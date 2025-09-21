@@ -8,19 +8,19 @@
     "asciinema-scenario.cachix.org-1:juWxRrRJSm6SI+AmLWkOYpMg0GOzhQUrG2emoTgS/Ts="
   ];
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-  inputs.flake-compat.url = "github:edolstra/flake-compat";
+  inputs.nixpkgs.url = "github:meta-introspector/nixpkgs?ref=feature/CRQ-016-nixify";
+  inputs.flake-compat.url = "github:meta-introspector/flake-compat?ref=feature/CRQ-016-nixify";
   inputs.flake-compat.flake = false;
-  inputs.flake-utils.url = "github:numtide/flake-utils";
-  inputs.gitignore.url = "github:hercules-ci/gitignore.nix";
+  inputs.flake-utils.url = "github:meta-introspector/flake-utils?ref=feature/CRQ-016-nixify";
+  inputs.gitignore.url = "github:meta-introspector/gitignore.nix?ref=feature/CRQ-016-nixify";
   inputs.gitignore.inputs.nixpkgs.follows = "nixpkgs";
-  inputs.pre-commit-hooks.url = "github:cachix/pre-commit-hooks.nix";
+  inputs.pre-commit-hooks.url = "github:meta-introspector/pre-commit-hooks.nix?ref=feature/CRQ-016-nixify";
   inputs.pre-commit-hooks.inputs.nixpkgs.follows = "nixpkgs";
   inputs.pre-commit-hooks.inputs.flake-utils.follows = "flake-utils";
-  inputs.rust-overlay.url = "github:oxalica/rust-overlay";
+  inputs.rust-overlay.url = "github:meta-introspector/rust-overlay?ref=feature/CRQ-016-nixify";
   inputs.rust-overlay.inputs.flake-utils.follows = "flake-utils";
   inputs.rust-overlay.inputs.nixpkgs.follows = "nixpkgs";
-  inputs.naersk.url = "github:nix-community/naersk";
+  inputs.naersk.url = "github:meta-introspector/naersk?ref=feature/CRQ-016-nixify";
   inputs.naersk.inputs.nixpkgs.follows = "nixpkgs";
 
   outputs = {
